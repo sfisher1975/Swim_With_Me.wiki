@@ -1,12 +1,10 @@
 # Progress and Goals
 
-Use progress graphs to explore race history and compare times with saved goals.
-
-Parents open **Progress**. Swimmers and family members open **My progress** inside the swim bubble.
+Use **Progress** in the parent app to explore race history and saved goals. Swimmer history is available under **History**; its chart may have different controls.
 
 ## Choose an event and course
 
-Select the event, then choose its course.
+Select an event and its course. Each course has a separate history and goals:
 
 | Course | Pool type |
 | --- | --- |
@@ -14,86 +12,49 @@ Select the event, then choose its course.
 | SCM | Short-course meters |
 | LCM | Long-course meters |
 
-Each course has its own history and goals. Times from different courses are not combined.
-
 ## Read the graph
 
-- Swim dates run from oldest to newest along the bottom.
-- Race times appear on the side.
-- Slower times are higher on the graph.
-- Faster times are lower on the graph.
-- Dropping time moves the line downward.
-- Filled points represent official swims.
-- Outlined points represent unofficial swims.
-- Dashed lines represent saved goals and time standards.
+Dates appear along the bottom and race times on the side. **Faster times appear lower.** A downward line means a time drop.
 
-Goal names and target times appear in the legend beneath the chart.
+Swims appear in chronological order. Points are spaced by swim order rather than the exact number of days between races. Separate swims on the same day remain separate points.
 
-Swims are spaced in chronological order. The distance between points does not represent the exact number of days between races.
+The smaller chart keeps its familiar presentation. Open **Full screen** for the expanded parent graph.
 
-Separate swims on the same day have separate points.
+## Expanded graph
 
-## View race details
+- Choose **Month**, **Season**, **Year** or **All** to change the displayed history.
+- Month and Year cover the recent month or year. Season currently means January 1 of the current year onward, rather than a custom team season.
+- Tap a point or use **Selected swim** to choose a result.
+- Read the selected time, place, official/unofficial status and change from the previous matching swim.
+- Use **Videos** to open videos for that result.
+- If a personal goal is saved, use the **Goal** checkbox to show or hide it.
+- Choose **Close** to return.
 
-Tap a point to see:
+## Turn the phone sideways
 
-- Race time
-- Date
-- Meet name, or recorded place when available
-- Change from the previous swim for that event and course
+In landscape, the expanded graph adds:
 
-A time drop appears green. Added time appears red.
+| Control | Action |
+| --- | --- |
+| + / − | Show fewer or more swims. |
+| ← / → | Move toward earlier or later swims. |
+| Reset | Restore the full selected date range. |
 
-The first recorded swim has no previous time to compare with.
+You can also drag horizontally or pinch to explore the date range in landscape. The vertical time scale remains steady during zooming so changes stay comparable.
 
-## Use the graph on a phone
+Zoom and pan controls are available **only when the phone is sideways**. Portrait still allows date-range changes and swim selection. Empty ranges show a no-swims message; viewing the chart does not change saved results.
 
-Swipe sideways within the chart to explore a longer history.
-
-Choose **Full screen** for a larger view. Choose **Close** to return to the page.
-
-## Set a goal
-
-Parents manage goals.
+## Set or edit a goal
 
 1. Select the swimmer.
-2. Open **Goals**.
-3. Choose **Set goal**.
+2. Open **More → Goals**.
+3. Choose **Set goal**, or edit an existing goal.
 4. Select the event and course.
-5. Enter a personal target.
-6. Add B, BB, A, or AA time standards if desired.
-7. Save.
+5. Enter the personal target and any standards offered in the form.
+6. Save.
 
-Enter times as seconds, such as `39.35`, or minutes and seconds, such as `1:28.54`.
+Use seconds such as `39.35`, or minutes and seconds such as `1:28.54`. Check that any entered standards match the swimmer's event, course and age group. A saved goal only applies to its matching event and course.
 
-## Check time standards
-
-The parent enters the standards to track.
-
-Before saving them, verify the correct event, course, age group, and applicable published standards.
-
-The app does not automatically determine which standards apply.
-
-## Edit a goal
-
-Open **Goals**, find the event and course, and choose **Edit**.
-
-Update the target times and save.
-
-Only goals matching the graph's selected event and course appear.
-
-## When there are few swims
-
-- With no swims, saved goal lines can still appear.
-- With one swim, the graph shows one point.
-- With more swims, the graph connects the points in chronological order.
-
-Viewing the graph does not change any saved race times.
-
-## Something looks wrong?
-
-Check the event, course, date, and time in **Results**.
-
-See [[Troubleshooting]] for more help.
+If the graph looks wrong, check the saved event, course, date and time in **Results**. See [[Troubleshooting]].
 
 [Back to Home](Home)

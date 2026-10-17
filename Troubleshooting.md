@@ -59,7 +59,7 @@ If the app says to enable kid-device sign-in, the administrator must check the c
 
 The parent should check that the meet was saved for the correct swimmer.
 
-On the swimmer or family page, use **My meet** to select it.
+On the swimmer or family page, use **Meet** to select it.
 
 An event without a recorded result remains pending and does not have a result animation yet.
 
@@ -108,9 +108,31 @@ If removal continues to fail, the administrator should check that the current fa
 
 Check the version in the page header.
 
-Reload after the website update has published. If it remains old, try opening the app in a new browser tab.
+On iPhone, open **TestFlight → Swim With Me → Update**. A website reload does not install a new native app build. For the web app, reload after the website update has published or try a new browser tab.
 
 Tell the administrator which version you see.
+
+## I cannot return from Family Portal or Kid View
+
+Update to **1.24.2 or later** when available. Parent previews have **← Main screen**. Family and paired kid accounts retain their restricted navigation; sign out or use Leave this device when appropriate.
+
+## Video will not upload
+
+- Keep the app and upload screen open.
+- Use **Retry upload** for an interrupted upload in the current session.
+- Trim a clip if it is over 50 MB after preparation.
+- For **Could not read prepared video**, update to 1.24.1 or later.
+- A storage rule correction addressed **Could not start video upload (403)**. If it returns, report the exact error; repeatedly choosing the same video is not a permissions fix.
+
+See [[Race Videos]]. For stalled playback, choose **Reload video**.
+
+## The shared TestFlight link has no build
+
+Apple must approve an external test build before installations are available. The link may also be full or disabled. Ask the app owner to check it. Testers do not need an App Store Connect admin invitation. See [[iPhone Testing]].
+
+## The kid view has no video button
+
+Kid-view video entry points are still being checked in this beta. Report which race screen and version you are using. A parent's successful upload does not confirm that every kid-view screen has a working playback button.
 
 ## What to include when asking for help
 

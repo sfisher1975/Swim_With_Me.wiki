@@ -2,7 +2,7 @@
 
 The parent account manages the family, swimmers, meets, results, goals, and access.
 
-After signing in, you start on **Overview**.
+After signing in, you start on **Home**. The bottom navigation offers Home, Meets, Results, Progress and More. Use **More** for Goals, People & access, Family Portal and Kid View.
 
 ## Choose a swimmer
 
@@ -21,7 +21,7 @@ Check the selected swimmer before adding a meet, result, or goal.
 
 | Page | What you can do |
 | --- | --- |
-| Overview | View recent swims, goals, and upcoming meets. |
+| Home | View recent swims, goals, and upcoming meets. |
 | Results | Add, edit, or delete recorded swim times. |
 | Progress | View race history by event and course. |
 | Goals | Set personal goals and time standards. |
@@ -62,7 +62,7 @@ See [[Progress and Goals]].
 3. Share the app link and code with your family member.
 4. After they sign up and request access, find their request.
 5. Select the swimmers they can follow.
-6. Choose **Approve selected swimmers**.
+6. Choose **Approve access** after reviewing the account type and swimmer permissions.
 
 You can change permissions or remove a member later.
 
@@ -92,6 +92,18 @@ The swimmer can also customize their bubble using **Make it yours** on their pag
 Open **Family portal**, choose the swimmer and a finished race, then use **Family cheers** to send a message.
 
 Replies from the swimmer appear in that race's conversation.
+
+## Return from a preview
+
+In version **1.24.2**, parent previews of Family Portal and Kid View have a **← Main screen** button. This returns to Home without signing out. Actual family and kid accounts keep their restricted navigation.
+
+## Race videos
+
+Open a saved result and choose **Race videos** to record or choose a clip. See [[Race Videos]] for upload, playback and removal instructions.
+
+## Parent permissions
+
+The isolated **Parent verification test** panel is removed in 1.24.2. Where available, real **Child permissions** remains separate. Follow its parent notice and verification steps before connecting new child devices when requested.
 
 ## Need help?
 

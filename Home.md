@@ -1,25 +1,29 @@
 # Swim With Me — User Guide
 
-Track meets, race times, and goals, and share encouragement with your swimmer.
+Track swim meets, race times and goals, share encouragement, and watch private race videos.
 
-[Open Swim With Me](https://sfisher1975.github.io/Swim_With_Me/)
+These instructions cover the iPhone app through **1.24.2**. Features can differ in older builds or the web app. Version 1.24.2 was submitted for external TestFlight review; submission does not mean it is approved.
 
 ## Choose your guide
 
-- [[Getting Started]] — choose the right login and get connected.
-- [[Parent Guide]] — manage your family and swimmers.
-- [[Meets and Results]] — plan meets and record times.
-- [[Family Access]] — sign up and manage permissions.
-- [[Swimmer Guide]] — connect a kid device and explore the swim bubble.
-- [[Progress and Goals]] — read graphs and set target times.
-- [[Troubleshooting]] — solve common problems.
+- [[Getting Started]] — choose a login and connect to your family.
+- [[Parent Guide]] — manage swimmers and find your way around.
+- [[Meets and Results]] — plan races and record times.
+- [[Family Access]] — approve family members and follow swimmers.
+- [[Swimmer Guide]] — connect a kid device and explore meets and history.
+- [[Progress and Goals]] — use the expanded graph and landscape controls.
+- [[Race Videos]] — upload, watch, slow down and remove videos.
+- [[iPhone Testing]] — install and update with TestFlight.
+- [[Troubleshooting]] — resolve common problems.
 
-## Three ways to use the app
+## Choose the right account
 
 | Role | What it is for |
 | --- | --- |
-| Parent | Manage swimmers, meets, results, goals, and access. |
-| Family & friends | Follow assigned swimmers and send cheers. |
-| Swimmer | See your own swim page and reply to your family. |
+| Parent | Manage swimmers, meets, results, goals, family access and race videos. |
+| Family & friends | Follow assigned swimmers, send cheers and watch their videos. |
+| Swimmer | Use the restricted swimmer experience and view permitted race videos. |
 
-These instructions describe **v1.13.1**.
+TestFlight installs the app. Family approval and device pairing control access inside it.
+
+[Open the web app](https://sfisher1975.github.io/Swim_With_Me/)

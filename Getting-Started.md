@@ -2,7 +2,7 @@
 
 [Open Swim With Me](https://sfisher1975.github.io/Swim_With_Me/)
 
-Choose the login option that matches how you will use the app.
+For iPhone installation and updates, see [[iPhone Testing]]. Choose the login option that matches how you will use the app. Installing through TestFlight does not grant family access.
 
 ## Parent
 
@@ -41,7 +41,7 @@ See [[Family Access]] for more details.
 
 Swimmers use a parent-provided QR code or pairing code to connect their device.
 
-1. Ask the parent to open **People & access**.
+1. Ask the parent to open **More → People & access** and complete any required Child permissions steps.
 2. Have them choose **Connect kid device** beside your name.
 3. Scan the QR code with your phone's camera and open the link.
 4. Alternatively, choose **Swimmer** on the app's opening screen and enter the pairing code.

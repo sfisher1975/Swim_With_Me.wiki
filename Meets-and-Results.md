@@ -56,7 +56,7 @@ The meet and its events appear on the swimmer's page.
 - Pending events wait for a result.
 - Finished events can be tapped to show the result and animation.
 - Tapping a finished event scrolls toward the animation.
-- The swimmer can select a different saved meet using **My meet**.
+- The swimmer can select a different saved meet using **Meet**.
 
 Family members can also follow finished races and send cheers.
 
@@ -84,6 +84,10 @@ If the swim belongs to an event already scheduled in a meet, enter it through th
 4. Update and save, or choose **Delete**.
 
 Review the confirmation before deleting. Deleting a recorded swim permanently removes that result and its associated race messages.
+
+## Attached videos
+
+Choose **Race videos** from a saved result to add or watch a clip. See [[Race Videos]]. Remove attached videos before deleting a result or choosing to delete a meet together with its times.
 
 ## Remove a scheduled event
 

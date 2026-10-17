@@ -33,7 +33,7 @@ Your account needs parent approval before you can see swimmers.
 2. Find **Access requests**.
 3. Check the person's name and email.
 4. Select the swimmers they should follow.
-5. Choose **Approve selected swimmers**.
+5. Review the account type and choose **Approve access**.
 
 Choose **Decline** if you do not want to approve the request.
 
@@ -56,23 +56,20 @@ The family portal itself remains a viewing and messaging screen.
 ## Follow a swimmer
 
 1. Sign in through **Family & friends**.
-2. Choose a swimmer using **Following**.
-3. Use **My meet** to choose a meet.
-4. Tap a finished race to view its result.
-5. Open **My progress** to explore their history.
+2. Choose a swimmer using **Following**, when more than one is available.
+3. Use **Meet** to select a saved meet, when more than one is available.
+4. Read finished race cards or pending events.
+5. Choose **Race videos** on a finished race to watch available videos.
 
-Only swimmers assigned by the parent are available.
+Only swimmers assigned by the parent are available. The portal is a viewing and messaging screen; parents manage records and videos.
 
 ## Send a cheer
 
-1. Choose the swimmer and a finished race.
-2. Find **Family cheers**.
-3. Enter your name and message.
-4. Choose **Send cheer**.
+Choose **Send a Cheer** on the race, enter your name and message, and send it. Cheers can be sent before or after a result is recorded when the race is scheduled in a meet.
 
-The swimmer can reply from their linked swimmer account.
+Messages are visible to accounts with access to that swimmer and race. The swimmer can reply from their linked account.
 
-Messages belong to the selected race and are visible to the swimmer and authorized family members.
+A parent preview has **← Main screen** in 1.24.2. A family member uses **Sign out** to leave their account.
 
 ## Remove a family member
 

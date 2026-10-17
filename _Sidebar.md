@@ -7,8 +7,8 @@
 - [[Family Access]]
 - [[Swimmer Guide]]
 - [[Progress and Goals]]
+- [[Race Videos]]
+- [[iPhone Testing]]
 - [[Troubleshooting]]
 
----
-
-[Open the app](https://sfisher1975.github.io/Swim_With_Me/)
+[Open the web app](https://sfisher1975.github.io/Swim_With_Me/)
